@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Nilesh Sonavane</title><desc id="desc">Software Developer | .NET and Java Backend Development</desc>
+<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#15385b"/><stop offset="1" stop-color="#19574e"/></linearGradient><linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1d5689"/><stop offset="1" stop-color="#369b82"/></linearGradient></defs>
+<rect width="1200" height="250" rx="12" fill="url(#base)"/>
+<path d="M0 42 C210 105 340 12 580 44 S980 92 1200 28 V250 H0Z" fill="url(#wave)" opacity=".37"/>
+<path d="M0 190 C220 116 350 216 600 180 S990 130 1200 171 V250 H0Z" fill="url(#wave)" opacity=".62"/>
+<path d="M0 222 C240 252 370 172 620 210 S1010 240 1200 197 V250 H0Z" fill="url(#wave)" opacity=".85"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle" fill="#ffffff"><text x="600" y="112" font-size="49" font-weight="700">Nilesh Sonavane</text><text x="600" y="154" font-size="25" font-weight="500">Software Developer | .NET &amp; Java Backend Development</text></g>
+</svg>
